@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+opencv-python>=4.10.0
+scipy>=1.14.0
+dlib>=19.24.2
+imutils>=0.5.4
+pygame>=2.5.2
+numpy>=1.26.0
